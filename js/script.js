@@ -1,29 +1,99 @@
 // Toggle menu + change icon
 document.querySelector(".toggler").addEventListener("click", function () {
-    const menu = document.querySelector(".menu-part");
-    const icon = this.querySelector("i");
-    menu.classList.toggle("d-block");
+  const menu = document.querySelector(".menu-part");
+  const icon = this.querySelector("i");
+  menu.classList.toggle("d-block");
 
-    // Switch icon
-    if (icon.classList.contains("fa-bars")) {
-        icon.classList.remove("fa-bars");
-        icon.classList.add("fa-xmark");
-    } else {
-        icon.classList.remove("fa-xmark");
-        icon.classList.add("fa-bars");
-    }
+  // Switch icon
+  if (icon.classList.contains("fa-bars")) {
+    icon.classList.remove("fa-bars");
+    icon.classList.add("fa-xmark");
+  } else {
+    icon.classList.remove("fa-xmark");
+    icon.classList.add("fa-bars");
+  }
 });
 
 // Auto close when clicking a nav link
-document.querySelectorAll(".menu-part a").forEach(link => {
-    link.addEventListener("click", function () {
-        document.querySelector(".menu-part").classList.remove("d-block");
+document.querySelectorAll(".menu-part a").forEach((link) => {
+  link.addEventListener("click", function () {
+    document.querySelector(".menu-part").classList.remove("d-block");
 
-        const icon = document.querySelector(".toggler i");
-        icon.classList.remove("fa-xmark");
-        icon.classList.add("fa-bars");
-    });
+    const icon = document.querySelector(".toggler i");
+    icon.classList.remove("fa-xmark");
+    icon.classList.add("fa-bars");
+  });
 });
 
-console.log(3 - 2 + "1")
+// dynamic skill offset
+window.onload = function () {
+  let meter = document.querySelectorAll(".meter");
 
+  meter.forEach(function (meter, i) {
+    let percent = meter
+      .closest(".item")
+      .querySelector("h4")
+      .textContent.replace("%", "");
+
+    // total circle length=377;
+    let total = 377;
+
+    let offset = total - (total * percent) / 100;
+
+    meter.style.strokeDashoffset = offset;
+  });
+};
+
+// Project Filter” or “Category Filter” feature
+let projects = document.querySelectorAll(".project");
+function filterProjects(catagory) {
+  if (catagory === "all") {
+    projects.forEach(function (project) {
+      project.style.display = "block";
+    });
+  } else {
+    projects.forEach(function (project) {
+      project.style.display = "none";
+    });
+    // To show a particular project
+    let selectedprctCatagory = document.querySelectorAll("." + catagory);
+    selectedprctCatagory.forEach(function (project) {
+      project.style.display = "block";
+    });
+  }
+}
+
+// scroll - up - btn
+let btn = document.getElementById("scrollBtn");
+window.addEventListener("scroll", function () {
+  //page scroll
+  let scrollTop = window.scrollY || document.documentElement.scrollTop;
+  //displayarea height
+  let windowHeight = window.innerHeight;
+  // total document height
+  let docHeight = document.documentElement.scrollHeight;
+
+  if (scrollTop + windowHeight >= docHeight - 10) {
+    btn.style.display = "block";
+  } else {
+    btn.style.display = "none";
+  }
+});
+
+btn.addEventListener("click", function (e) {
+  e.preventDefault();
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth", // ✅ smooth animation
+  });
+});
+
+//sticky-navbar on tablet screen
+let navBar = document.querySelector(".navbar");
+window.addEventListener("scroll", function () {
+  if (window.pageYOffset > 80) {
+    navBar.classList.add("sticky");
+  } else {
+    navBar.classList.remove("sticky");
+  }
+});

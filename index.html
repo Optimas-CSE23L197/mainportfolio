@@ -1,679 +1,1033 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Portfolio</title>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Animesh Karan</title>
 
     <!-- favicons -->
-    <link rel="icon" type="image/png" href="fav/favicon-96x96.png" sizes="96x96" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="fav/favicon-96x96.png"
+      sizes="96x96"
+    />
     <link rel="icon" type="image/svg+xml" href="fav/favicon.svg" />
     <link rel="shortcut icon" href="fav/favicon.ico" />
-    <link rel="apple-touch-icon" sizes="180x180" href="fav/apple-touch-icon.png" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="fav/apple-touch-icon.png"
+    />
     <link rel="manifest" href="fav/site.webmanifest" />
 
     <!--font-font-awesome-->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
-        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
 
     <!-- Bootstrap -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
 
     <!-- jquery -->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 
+    <!-- aos css -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
     <!-- custom css -->
-    <link rel="stylesheet" href="css/style.css">
-</head>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
 
-<body>
-
+  <body>
     <!-- navbar -->
     <nav class="navbar">
-        <div class="container">
-            <div class="nav-wrapper d-flex align-items-center">
-                <div class="logo-part">
-
-                    <a href="#" target="_blank">
-                        <p class="logo-text">Animesh</p>
-                    </a>
-                    <div class="toggler">
-                        <i class="fa-solid fa-bars"></i>
-                    </div>
-                </div>
-
-                <div class="menu-part">
-                    <ul class="d-flex">
-                        <li><a href="#home" class="active">Home</a></li>
-                        <li><a href="#service">Services</a></li>
-                        <li><a href="#about">About me</a></li>
-                        <li><a href="#projects">Projects</a></li>
-                        <li><a href="#hire">Contact me</a></li>
-                    </ul>
-                </div>
-                <div class="buuton-part">
-                    <div class="nav-btn">
-                        <a href="#hire">Hire me</a>
-                    </div>
-                </div>
+      <div class="container">
+        <div class="nav-wrapper d-flex align-items-center">
+          <div class="logo-part">
+            <a href="#" target="_blank">
+              <p class="logo-text">Animesh</p>
+            </a>
+            <div class="toggler">
+              <i class="fa-solid fa-bars"></i>
             </div>
+          </div>
+
+          <div class="menu-part">
+            <ul class="d-flex">
+              <li><a href="#home" class="active">Home</a></li>
+              <li><a href="#service">Services</a></li>
+              <li><a href="#about">About me</a></li>
+              <li><a href="#projects">Projects</a></li>
+              <li><a href="#hire">Contact me</a></li>
+            </ul>
+          </div>
+          <div class="buuton-part">
+            <div class="nav-btn">
+              <a href="#hire">Hire me</a>
+            </div>
+          </div>
         </div>
+      </div>
     </nav>
 
     <!-- banner -->
     <section class="banner" id="home">
-        <div class="container">
-            <div class="banner-content-main">
-                <div class="row align-items-center banner-left-right-content-wrapper">
-                    <div class="col-lg-6">
-                        <div class="banner-left-text">
-                            <p>Hi I am <br> <span>Animesh Karan</span></p>
-                            <!-- -->
-                            <h1> <span id="element"></span></h1>
-                            <ul class="social-icons d-flex">
-                                <li><a href="https://www.linkedin.com/in/animesh-karan-664247368/" target="_blank"><i
-                                            class="fa-brands fa-linkedin-in"></i></a></li>
-                                <li><a href="https://github.com/Optimas-CSE23L197" target="_blank"><i
-                                            class="fa-brands fa-github"></i></a>
-                                </li>
-                            </ul>
-                            <div class="btn-wrapper d-flex">
-                                <div class="first-btn">
-                                    <a href="#hire" class="univ-btn">Hire me</a>
-                                </div>
+      <div class="container">
+        <div class="banner-content-main">
+          <div class="row align-items-center banner-left-right-content-wrapper">
+            <!-- Left Side -->
+            <div
+              class="col-lg-6"
+              data-aos="fade-right"
+              data-aos-duration="1000"
+            >
+              <div class="banner-left-text">
+                <p data-aos="fade-up" data-aos-delay="100">
+                  Hi I am <br />
+                  <span>Animesh Karan</span>
+                </p>
 
-                                <div class="second-btn">
-                                    <a href="assets/Animesh_Karan_Main_Portfolio_CV.pdf" class="univ-btn" download>Download CV </a>
-                                </div>
-                            </div>
+                <h1 data-aos="fade-up" data-aos-delay="200">
+                  <span id="element"></span>
+                </h1>
 
-                            <div class="items-wrapper">
-                                <div class="item items-one-after-line">
-                                    <h5>1+</h5>
-                                    <p>Learning</p>
-                                </div>
-                                <div class="item  items-one-after-line">
-                                    <h5>5+</h5>
-                                    <p>Projects</p>
-                                </div>
-                                <div class="item">
-                                    <h5>1+</h5>
-                                    <p>Trainings</p>
-                                </div>
-                            </div>
+                <ul
+                  class="social-icons d-flex"
+                  data-aos="zoom-in"
+                  data-aos-delay="300"
+                >
+                  <li>
+                    <a
+                      href="https://www.linkedin.com/in/animesh-karan-664247368/"
+                      target="_blank"
+                      ><i class="fa-brands fa-linkedin-in"></i
+                    ></a>
+                  </li>
+                  <li>
+                    <a
+                      href="https://github.com/Optimas-CSE23L197"
+                      target="_blank"
+                      ><i class="fa-brands fa-github"></i
+                    ></a>
+                  </li>
+                </ul>
 
-                        </div>
-                    </div>
-                    <div class="col-lg-5">
-                        <figure class="my-image">
-                            <img src="images/p1.png" class="img-fluid" alt="banner-right-img">
-                        </figure>
-                    </div>
+                <div
+                  class="btn-wrapper d-flex"
+                  data-aos="fade-up"
+                  data-aos-delay="400"
+                >
+                  <div class="first-btn">
+                    <a href="#hire" class="univ-btn">Hire me</a>
+                  </div>
+                  <div class="second-btn">
+                    <a
+                      href="assets/Animesh_Karan_Main_Portfolio_CV.pdf"
+                      class="univ-btn"
+                      download
+                      >Download CV</a
+                    >
+                  </div>
                 </div>
+
+                <div
+                  class="items-wrapper"
+                  data-aos="fade-up"
+                  data-aos-delay="500"
+                >
+                  <div class="item items-one-after-line">
+                    <h5>1+</h5>
+                    <p>Learning</p>
+                  </div>
+                  <div class="item items-one-after-line">
+                    <h5>5+</h5>
+                    <p>Projects</p>
+                  </div>
+                  <div class="item">
+                    <h5>1+</h5>
+                    <p>Trainings</p>
+                  </div>
+                </div>
+              </div>
             </div>
+
+            <!-- Right Side (Image) -->
+            <div class="col-lg-5" data-aos="fade-left" data-aos-duration="1000">
+              <figure class="my-image" data-aos="zoom-in" data-aos-delay="600">
+                <img
+                  src="images/p1.png"
+                  class="img-fluid"
+                  alt="banner-right-img"
+                />
+              </figure>
+            </div>
+          </div>
         </div>
+      </div>
     </section>
 
     <!-- portfolio-sec-two -->
     <section class="portfolio-sec-two" id="service">
-        <div class="container">
-
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="service-heading-content text-center">
-                        <h2 class="univ-heading-two-bottom">Services</h2>
-                        <p class="univ-sub-para">Turning ideas into seamless digital experiences. I craft and launch modern web applications that connect design, function, and value.
-                        </p>
-                    </div>
-                </div>
+      <div class="container">
+        <!-- Heading -->
+        <div
+          class="row justify-content-center"
+          data-aos="fade-up"
+          data-aos-duration="1000"
+        >
+          <div class="col-lg-8">
+            <div class="service-heading-content text-center">
+              <h2 class="univ-heading-two-bottom">Services</h2>
+              <p class="univ-sub-para">
+                Turning ideas into seamless digital experiences. I craft and
+                launch modern web applications that connect design, function,
+                and value.
+              </p>
             </div>
+          </div>
+        </div>
 
-            <div class="items-wrapper">
-                <div class="items-wrapper">
-    <div class="row">
-        <div class="col-lg-4 col-md-6">
-            <div class="item">
+        <!-- Service Items -->
+        <div class="items-wrapper">
+          <div class="row">
+            <!-- Service 1 -->
+            <div
+              class="col-lg-4 col-md-6"
+              data-aos="zoom-in"
+              data-aos-delay="100"
+            >
+              <div class="item">
                 <figure>
-                    <img src="images/2-User.png" class="img-fluid" alt="serivice-img-1">
+                  <img
+                    src="images/2-User.png"
+                    class="img-fluid"
+                    alt="service-img-1"
+                  />
                 </figure>
                 <h3>Responsive Web Design</h3>
-                <p>I create modern, mobile-friendly layouts that look great on all screen sizes and deliver smooth user experiences.</p>
+                <p>
+                  I create modern, mobile-friendly layouts that look great on
+                  all screen sizes and deliver smooth user experiences.
+                </p>
+              </div>
             </div>
-        </div>
-        <div class="col-lg-4 col-md-6">
-            <div class="item">
+
+            <!-- Service 2 -->
+            <div
+              class="col-lg-4 col-md-6"
+              data-aos="zoom-in"
+              data-aos-delay="200"
+            >
+              <div class="item">
                 <figure>
-                    <img src="images/2-User.png" class="img-fluid" alt="serivice-img-2">
+                  <img
+                    src="images/2-User.png"
+                    class="img-fluid"
+                    alt="service-img-2"
+                  />
                 </figure>
                 <h3>Frontend Development</h3>
-                <p>I build interactive and accessible interfaces using HTML, CSS, JavaScript, and frameworks like React or Next.js.</p>
+                <p>
+                  I build interactive and accessible interfaces using HTML, CSS,
+                  JavaScript, and frameworks like React or Next.js.
+                </p>
+              </div>
             </div>
-        </div>
 
-        <div class="col-lg-4 col-md-6">
-            <div class="item">
+            <!-- Service 3 -->
+            <div
+              class="col-lg-4 col-md-6"
+              data-aos="zoom-in"
+              data-aos-delay="300"
+            >
+              <div class="item">
                 <figure>
-                    <img src="images/2-User.png" class="img-fluid" alt="service-img-3">
+                  <img
+                    src="images/2-User.png"
+                    class="img-fluid"
+                    alt="service-img-3"
+                  />
                 </figure>
                 <h3>Backend Development</h3>
-                <p>I develop secure and scalable server-side logic using Node.js and Express, connecting apps with powerful APIs ensure seamless communication</p>
+                <p>
+                  I develop secure and scalable server-side logic using Node.js
+                  and Express, connecting apps with powerful APIs to ensure
+                  seamless communication.
+                </p>
+              </div>
             </div>
-        </div>
 
-        <div class="col-lg-4 col-md-6">
-            <div class="item">
+            <!-- Service 4 -->
+            <div
+              class="col-lg-4 col-md-6"
+              data-aos="zoom-in"
+              data-aos-delay="400"
+            >
+              <div class="item">
                 <figure>
-                    <img src="images/2-User.png" class="img-fluid" alt="service-img-4">
+                  <img
+                    src="images/2-User.png"
+                    class="img-fluid"
+                    alt="service-img-4"
+                  />
                 </figure>
                 <h3>Performance Optimization</h3>
-                <p>I enhance website speed and efficiency through optimized code, caching, and best web performance practices.</p>
+                <p>
+                  I enhance website speed and efficiency through optimized code,
+                  caching, and best web performance practices.
+                </p>
+              </div>
             </div>
-        </div>
 
-        <div class="col-lg-4 col-md-6">
-            <div class="item">
+            <!-- Service 5 -->
+            <div
+              class="col-lg-4 col-md-6"
+              data-aos="zoom-in"
+              data-aos-delay="500"
+            >
+              <div class="item">
                 <figure>
-                    <img src="images/2-User.png" class="img-fluid" alt="service-img-5">
+                  <img
+                    src="images/2-User.png"
+                    class="img-fluid"
+                    alt="service-img-5"
+                  />
                 </figure>
                 <h3>Deployment & Hosting</h3>
-                <p>I deploy and manage web projects using platforms like Vercel, Netlify, and AWS for reliable, scalable performance.</p>
+                <p>
+                  I deploy and manage web projects using platforms like Vercel,
+                  Netlify, and AWS for reliable, scalable performance.
+                </p>
+              </div>
             </div>
-        </div>
 
-        <div class="col-lg-4 col-md-6">
-            <div class="item">
+            <!-- Service 6 -->
+            <div
+              class="col-lg-4 col-md-6"
+              data-aos="zoom-in"
+              data-aos-delay="600"
+            >
+              <div class="item">
                 <figure>
-                    <img src="images/2-User.png" class="img-fluid" alt="service-img-6">
+                  <img
+                    src="images/2-User.png"
+                    class="img-fluid"
+                    alt="service-img-6"
+                  />
                 </figure>
                 <h3>Database Management</h3>
-                <p>I design and manage databases with MongoDB or MySQL to ensure secure, efficient, and well-structured data storage.</p>
+                <p>
+                  I design and manage databases with MongoDB or MySQL to ensure
+                  secure, efficient, and well-structured data storage.
+                </p>
+              </div>
             </div>
+          </div>
         </div>
-    </div>
-</div>
-
-
-            </div>
-        </div>
+      </div>
     </section>
 
     <!-- portfolio-sec-three -->
     <section class="portfolio-sec-three" id="about">
-        <div class="container">
-
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="service-heading-content text-center">
-                        <h2 class="univ-heading-two-bottom">About Me</h2>
-                        <p class="univ-sub-para">A full-stack and UI/UX developer dedicated to building clean, user-centered designs and seamless web experiences</p>
-                    </div>
-                </div>
+      <div class="container">
+        <!-- Section Heading -->
+        <div
+          class="row justify-content-center"
+          data-aos="fade-up"
+          data-aos-duration="1000"
+        >
+          <div class="col-lg-8">
+            <div class="service-heading-content text-center">
+              <h2 class="univ-heading-two-bottom">About Me</h2>
+              <p class="univ-sub-para">
+                A full-stack and UI/UX developer dedicated to building clean,
+                user-centered designs and seamless web experiences.
+              </p>
             </div>
-
-            <div class="section-wrapper">
-                <div class="row align-items-center about-wrapper">
-                    <div class="col-lg-5 order-2 order-lg-1">
-                        <div class="left-content">
-                            <figure class="about-img">
-                                <img src="images/p2.png" alt="about-left-img" class="img-fluid">
-                            </figure>
-                        </div>
-                    </div>
-                    <div class="col-lg-6 order-1 order-lg-2">
-                        <div class="right-ceontent">
-                            <p>I am a passionate Full Stack Developer with a keen interest in building dynamic and user-centric web applications. My expertise spans frontend development with HTML, CSS, JavaScript, and React.js, as well as backend development using Java and SQL. I enjoy transforming design concepts into interactive, responsive, and scalable applications while ensuring clean, maintainable code. Driven by curiosity and continuous learning, I am always exploring new technologies, frameworks, and tools to enhance my development skills. I take pride in problem-solving, optimizing performance, and creating seamless user experiences. My goal is to contribute to meaningful projects where I can apply my technical knowledge, grow professionally, and deliver web solutions that make a real impact.</p>
-
-
-                            <div class="about-btn">
-                                <a href="assets/Animesh_Karan_Main_Portfolio_CV.pdf" class="univ-btn" download><i class="fa-solid fa-download"></i> Download CV </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="skill-wrapper d-flex">
-                <div class="item">
-                    <div class="main-box">
-                        <svg class="progresses" width="130" height="130" viewBox="0 0 140 140">
-                            <circle class="bg" cx="70" cy="70" r="60" />
-                            <circle class="meter" cx="70" cy="70" r="60">
-                        </svg>
-
-                        <i class="fa-brands fa-html5"></i>
-
-                    </div>
-
-                    <div class="label">
-                        <h4>85%</h4>
-                        <h5>HTML</h5>
-                    </div>
-                </div>
-
-                <div class="item">
-                    <div class="main-box">
-                        <svg class="progresses" width="130" height="130" viewBox="0 0 140 140">
-                            <circle class="bg" cx="70" cy="70" r="60" />
-                            <circle class="meter" cx="70" cy="70" r="60">
-                        </svg>
-
-                        <i class="fa-brands fa-css3-alt"></i>
-
-                    </div>
-
-                    <div class="label">
-                        <h4>85%</h4>
-                        <h5>CSS</h5>
-                    </div>
-                </div>
-
-                <div class="item">
-                    <div class="main-box">
-                        <svg class="progresses" width="130" height="130" viewBox="0 0 140 140">
-                            <circle class="bg" cx="70" cy="70" r="60" />
-                            <circle class="meter" cx="70" cy="70" r="60">
-                        </svg>
-
-                        <i class="fa-brands fa-bootstrap"></i>
-
-                    </div>
-
-                    <div class="label">
-                        <h4>85%</h4>
-                        <h5>BOOTSTRAP</h5>
-                    </div>
-                </div>
-
-                <div class="item">
-                    <div class="main-box">
-                        <svg class="progresses" width="130" height="130" viewBox="0 0 140 140">
-                            <circle class="bg" cx="70" cy="70" r="60" />
-                            <circle class="meter" cx="70" cy="70" r="60">
-                        </svg>
-
-                        <i class="fa-brands fa-js fa-sm"></i>
-
-                    </div>
-
-                    <div class="label">
-                        <h4>85%</h4>
-                        <h5>JAVASCRIPT</h5>
-                    </div>
-                </div>
-
-                <div class="item">
-                    <div class="main-box">
-                        <svg class="progresses" width="130" height="130" viewBox="0 0 140 140">
-                            <circle class="bg" cx="70" cy="70" r="60" />
-                            <circle class="meter" cx="70" cy="70" r="60">
-                        </svg>
-
-                        <i class="fa-brands fa-js fa-sm"></i>
-
-                    </div>
-
-                    <div class="label">
-                        <h4>85%</h4>
-                        <h5>JQUERY</h5>
-                    </div>
-                </div>
-
-                <div class="item">
-                    <div class="main-box">
-                        <svg class="progresses" width="130" height="130" viewBox="0 0 140 140">
-                            <circle class="bg" cx="70" cy="70" r="60" />
-                            <circle class="meter" cx="70" cy="70" r="60">
-                        </svg>
-
-                        <i class="fa-brands fa-react"></i>
-
-                    </div>
-
-                    <div class="label">
-                        <h4>85%</h4>
-                        <h5>REACT</h5>
-                    </div>
-                </div>
-
-                <div class="item">
-                    <div class="main-box">
-                        <svg class="progresses" width="130" height="130" viewBox="0 0 140 140">
-                            <circle class="bg" cx="70" cy="70" r="60" />
-                            <circle class="meter" cx="70" cy="70" r="60">
-                        </svg>
-
-                        <i class="fa-brands fa-java"></i>
-
-                    </div>
-
-                    <div class="label">
-                        <h4>85%</h4>
-                        <h5>JAVA</h5>
-                    </div>
-                </div>
-
-                <div class="item">
-                    <div class="main-box">
-                        <svg class="progresses" width="130" height="130" viewBox="0 0 140 140">
-                            <circle class="bg" cx="70" cy="70" r="60" />
-                            <circle class="meter" cx="70" cy="70" r="60">
-                        </svg>
-
-                        <i class="fa-solid fa-database"></i>
-
-                    </div>
-
-                    <div class="label">
-                        <h4>85%</h4>
-                        <h5>SQL</h5>
-                    </div>
-                </div>
-
-                <div class="item">
-                    <div class="main-box">
-                        <svg class="progresses" width="130" height="130" viewBox="0 0 140 140">
-                            <circle class="bg" cx="70" cy="70" r="60" />
-                            <circle class="meter" cx="70" cy="70" r="60">
-                        </svg>
-
-                        <i class="fa-brands fa-figma"></i>
-
-                    </div>
-
-                    <div class="label">
-                        <h4>85%</h4>
-                        <h5>figma</h5>
-                    </div>
-                </div>
-
-                <div class="item">
-                    <div class="main-box">
-                        <svg class="progresses" width="130" height="130" viewBox="0 0 140 140">
-                            <circle class="bg" cx="70" cy="70" r="60" />
-                            <circle class="meter" cx="70" cy="70" r="60">
-                        </svg>
-
-                        <i class="fa-solid fa-code-branch"></i>
-
-                    </div>
-
-                    <div class="label">
-                        <h4>85%</h4>
-                        <h5>GIT & github</h5>
-                    </div>
-                </div>
-            </div>
+          </div>
         </div>
+
+        <!-- About Content -->
+        <div class="section-wrapper">
+          <div class="row align-items-center about-wrapper">
+            <!-- Image Side -->
+            <div
+              class="col-lg-5 order-2 order-lg-1"
+              data-aos="fade-right"
+              data-aos-duration="1000"
+            >
+              <div class="left-content">
+                <figure class="about-img">
+                  <img
+                    src="images/p2.png"
+                    alt="about-left-img"
+                    class="img-fluid"
+                  />
+                </figure>
+              </div>
+            </div>
+
+            <!-- Text Side -->
+            <div
+              class="col-lg-6 order-1 order-lg-2"
+              data-aos="fade-left"
+              data-aos-duration="1000"
+              data-aos-delay="200"
+            >
+              <div class="right-ceontent">
+                <p>
+                  I am a passionate Full Stack Developer with a keen interest in
+                  building dynamic and user-centric web applications. My
+                  expertise spans frontend development with HTML, CSS,
+                  JavaScript, and React.js, as well as backend development using
+                  Java and SQL. I enjoy transforming design concepts into
+                  interactive, responsive, and scalable applications while
+                  ensuring clean, maintainable code. Driven by curiosity and
+                  continuous learning, I am always exploring new technologies,
+                  frameworks, and tools to enhance my development skills. My
+                  goal is to contribute to meaningful projects where I can apply
+                  my technical knowledge, grow professionally, and deliver web
+                  solutions that make a real impact.
+                </p>
+
+                <div class="about-btn" data-aos="zoom-in" data-aos-delay="400">
+                  <a
+                    href="assets/Animesh_Karan_Main_Portfolio_CV.pdf"
+                    class="univ-btn"
+                    download
+                  >
+                    <i class="fa-solid fa-download"></i> Download CV
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skill Circles -->
+        <div class="skill-wrapper d-flex flex-wrap justify-content-center mt-5">
+          <!-- HTML -->
+          <div class="item" data-aos="fade-up" data-aos-delay="100">
+            <div class="main-box">
+              <svg
+                class="progresses"
+                width="130"
+                height="130"
+                viewBox="0 0 140 140"
+              >
+                <circle class="bg" cx="70" cy="70" r="60" />
+                <circle class="meter" cx="70" cy="70" r="60"></circle>
+              </svg>
+              <i class="fa-brands fa-html5"></i>
+            </div>
+            <div class="label">
+              <h4>75%</h4>
+              <h5>HTML</h5>
+            </div>
+          </div>
+
+          <!-- CSS -->
+          <div class="item" data-aos="fade-up" data-aos-delay="200">
+            <div class="main-box">
+              <svg
+                class="progresses"
+                width="130"
+                height="130"
+                viewBox="0 0 140 140"
+              >
+                <circle class="bg" cx="70" cy="70" r="60" />
+                <circle class="meter" cx="70" cy="70" r="60"></circle>
+              </svg>
+              <i class="fa-brands fa-css3-alt"></i>
+            </div>
+            <div class="label">
+              <h4>75%</h4>
+              <h5>CSS</h5>
+            </div>
+          </div>
+
+          <!-- Bootstrap -->
+          <div class="item" data-aos="fade-up" data-aos-delay="300">
+            <div class="main-box">
+              <svg
+                class="progresses"
+                width="130"
+                height="130"
+                viewBox="0 0 140 140"
+              >
+                <circle class="bg" cx="70" cy="70" r="60" />
+                <circle class="meter" cx="70" cy="70" r="60"></circle>
+              </svg>
+              <i class="fa-brands fa-bootstrap"></i>
+            </div>
+            <div class="label">
+              <h4>60%</h4>
+              <h5>BOOTSTRAP</h5>
+            </div>
+          </div>
+
+          <!-- JavaScript -->
+          <div class="item" data-aos="fade-up" data-aos-delay="400">
+            <div class="main-box">
+              <svg
+                class="progresses"
+                width="130"
+                height="130"
+                viewBox="0 0 140 140"
+              >
+                <circle class="bg" cx="70" cy="70" r="60" />
+                <circle class="meter" cx="70" cy="70" r="60"></circle>
+              </svg>
+              <i class="fa-brands fa-js fa-sm"></i>
+            </div>
+            <div class="label">
+              <h4>65%</h4>
+              <h5>JAVASCRIPT</h5>
+            </div>
+          </div>
+
+          <!-- jQuery -->
+          <div class="item" data-aos="fade-up" data-aos-delay="500">
+            <div class="main-box">
+              <svg
+                class="progresses"
+                width="130"
+                height="130"
+                viewBox="0 0 140 140"
+              >
+                <circle class="bg" cx="70" cy="70" r="60" />
+                <circle class="meter" cx="70" cy="70" r="60"></circle>
+              </svg>
+              <i class="fa-brands fa-js fa-sm"></i>
+            </div>
+            <div class="label">
+              <h4>60%</h4>
+              <h5>JQUERY</h5>
+            </div>
+          </div>
+
+          <!-- React -->
+          <div class="item" data-aos="fade-up" data-aos-delay="600">
+            <div class="main-box">
+              <svg
+                class="progresses"
+                width="130"
+                height="130"
+                viewBox="0 0 140 140"
+              >
+                <circle class="bg" cx="70" cy="70" r="60" />
+                <circle class="meter" cx="70" cy="70" r="60"></circle>
+              </svg>
+              <i class="fa-brands fa-react"></i>
+            </div>
+            <div class="label">
+              <h4>10%</h4>
+              <h5>REACT</h5>
+            </div>
+          </div>
+
+          <!-- Java -->
+          <div class="item" data-aos="fade-up" data-aos-delay="700">
+            <div class="main-box">
+              <svg
+                class="progresses"
+                width="130"
+                height="130"
+                viewBox="0 0 140 140"
+              >
+                <circle class="bg" cx="70" cy="70" r="60" />
+                <circle class="meter" cx="70" cy="70" r="60"></circle>
+              </svg>
+              <i class="fa-brands fa-java"></i>
+            </div>
+            <div class="label">
+              <h4>70%</h4>
+              <h5>JAVA</h5>
+            </div>
+          </div>
+
+          <!-- SQL -->
+          <div class="item" data-aos="fade-up" data-aos-delay="800">
+            <div class="main-box">
+              <svg
+                class="progresses"
+                width="130"
+                height="130"
+                viewBox="0 0 140 140"
+              >
+                <circle class="bg" cx="70" cy="70" r="60" />
+                <circle class="meter" cx="70" cy="70" r="60"></circle>
+              </svg>
+              <i class="fa-solid fa-database"></i>
+            </div>
+            <div class="label">
+              <h4>40%</h4>
+              <h5>SQL</h5>
+            </div>
+          </div>
+
+          <!-- Figma -->
+          <div class="item" data-aos="fade-up" data-aos-delay="900">
+            <div class="main-box">
+              <svg
+                class="progresses"
+                width="130"
+                height="130"
+                viewBox="0 0 140 140"
+              >
+                <circle class="bg" cx="70" cy="70" r="60" />
+                <circle class="meter" cx="70" cy="70" r="60"></circle>
+              </svg>
+              <i class="fa-brands fa-figma"></i>
+            </div>
+            <div class="label">
+              <h4>50%</h4>
+              <h5>FIGMA</h5>
+            </div>
+          </div>
+
+          <!-- Git & GitHub -->
+          <div class="item" data-aos="fade-up" data-aos-delay="1000">
+            <div class="main-box">
+              <svg
+                class="progresses"
+                width="130"
+                height="130"
+                viewBox="0 0 140 140"
+              >
+                <circle class="bg" cx="70" cy="70" r="60" />
+                <circle class="meter" cx="70" cy="70" r="60"></circle>
+              </svg>
+              <i class="fa-solid fa-code-branch"></i>
+            </div>
+            <div class="label">
+              <h4>55%</h4>
+              <h5>GIT & GITHUB</h5>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- portfolio-sec-four -->
-
     <section class="portfolio-sec-four" id="projects">
-        <div class="container">
-            <div class="heading-content">
-                <h2 class="univ-heading-two-bottom text-center">Projects</h2>
-                <div class="btn-wrapper-main">
-                    <div class="btn-wrrapper">
-                        <ul>
-                            <li><a>All</a></li>
-                            <li><a>Html & css</a></li>
-                            <li><a>bootstrap</a></li>
-                            <li><a>javascript</a></li>
-                            <li><a>jquery</a></li>
-                        </ul>
-                    </div>
-                </div>
+      <div class="container">
+        <!-- Heading Section -->
+        <div class="heading-content">
+          <h2 class="univ-heading-two-bottom text-center">Projects</h2>
+          <div class="btn-wrapper-main">
+            <div class="btn-wrrapper">
+              <ul>
+                <li><a onclick="filterProjects('all')">All</a></li>
+                <li><a onclick="filterProjects('htmlCss')">HTML & CSS</a></li>
+                <li><a onclick="filterProjects('boots_trap')">Bootstrap</a></li>
+                <li>
+                  <a onclick="filterProjects('javascript')">JavaScript</a>
+                </li>
+                <li><a onclick="filterProjects('jquery')">jQuery</a></li>
+              </ul>
             </div>
-
-
-            <div class="items-wrapper">
-
-                <div class="row justify-content-start">
-                    <div class="col-lg-4 col-md-6">
-                        <a href="https://animesh-mentalhealth.netlify.app/" target="_blank">
-                            <div class="item">
-                                <figure>
-                                    <img src="images/mental-health.png" alt="mental-health" class="img-fluid">
-                                </figure>
-                                <figcaption>
-                                    <h5>Mental health Landing Page</h5>
-                                    <p>Supporting mental wellness by providing accessible resources and expert guidance. Offering practical tools to manage stress, anxiety, and emotional challenges. Creating a safe, engaging platform that promotes self-care and awareness.
-                                    </p>
-                                </figcaption>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="col-lg-4 col-md-6">
-                        <a href="https://animesh-elearning.netlify.app/" target="_blank">
-                            <div class="item">
-                                <figure>
-                                    <img src="images/education.png" alt="e-learning" class="img-fluid">
-                                </figure>
-                                <figcaption>
-                                    <h5>E-Learning Landing Page</h5>
-                                    <p>Providing an interactive and user-friendly platform for online learning and skill development. Offering courses, tutorials, and resources designed to enhance knowledge effectively. Creating a responsive and engaging interface that makes learning accessible, convenient, and enjoyable for all users.
-                                    </p>
-                                </figcaption>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="col-lg-4 col-md-6">
-                        <a href="https://animesh-furnishop.netlify.app/" target="_blank">
-                            <div class="item">
-                            <figure>
-                                <img src="images/furniture.png" alt="furniture" class="img-fluid">
-                            </figure>
-                            <figcaption>
-                                <h5>Furniture Landing Page</h5>
-                                <p>A modern and responsive landing page designed for a furniture brand. It features a clean layout, elegant typography, and smooth interactions to highlight products effectively. Built with HTML, CSS, and JavaScript, this project focuses on usability, aesthetics, and an engaging user experience.</p>
-                            </figcaption>
-                        </div>
-                        </a>
-                    </div>
-                    <div class="col-lg-4 col-md-6">
-                        <a href="https://animesh-celestia-noire.netlify.app/" target="_blank">
-                            <div class="item  all htmlCss">
-                                <figure>
-                                    <img src="images/clasteria-noire.png" alt="clasteria-noire" class="img-fluid">
-                                </figure>
-                                <figcaption>
-                                    <h5>Space Website Landing Page</h5>
-                                    <p>A visually captivating landing page inspired by space exploration. Designed with a futuristic theme, smooth animations, and responsive layouts to create an immersive user experience. Developed using HTML, CSS, and JavaScript, this project emphasizes creative design, interactivity, and modern web aesthetics.</p>
-                                </figcaption>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="col-lg-4 col-md-6">
-                        <a href="https://mainproject5.netlify.app/" target="_blank">
-                            <div class="item">
-                                <figure>
-                                    <img src="images/factorypro.png" alt="FactoryPro" class="img-fluid">
-                                </figure>
-                                <figcaption>
-                                    <h5>FactoryPro Website</h5>
-                                    <p>A fully functional manufacturing company website built to showcase products, services, and operations seamlessly. This project includes multiple dynamic sections such as home, about, services, and contact pages — all optimized for performance and user engagement. Developed with HTML, CSS, and JavaScript.</p>
-                                </figcaption>
-                            </div>
-                        </a>
-                    </div>
-                    <div class="col-lg-4 col-md-6">
-                        <a href="https://animeshportfolio144.netlify.app/" target="_blank">
-                            <div class="item">
-                                <figure>
-                                    <img src="images/image.png" alt="Portfolio" class="img-fluid">
-                                </figure>
-                                <figcaption>
-                                    <h5>Portfolio Website</h5>
-                                    <p>A personal portfolio website designed and developed to showcase my skills, projects, and experience as a full stack developer. Built with HTML, CSS, and JavaScript, it features a clean UI, smooth animations, and a fully responsive layout. This project reflects my design sense, technical proficiency, and passion for creating modern web experiences.</p>
-                                </figcaption>
-                            </div>
-                        </a>
-                    </div>
-                </div>
-
-
-            </div>
+          </div>
         </div>
+
+        <!-- Projects Grid -->
+        <div class="items-wrapper">
+          <div class="row justify-content-start">
+            <!-- Project 1 -->
+            <div class="col-lg-4 col-md-6 project htmlCss javascript">
+              <a
+                href="https://animesh-mentalhealth.netlify.app/"
+                target="_blank"
+              >
+                <div class="item">
+                  <figure>
+                    <img
+                      src="images/mental-health.png"
+                      alt="mental-health"
+                      class="img-fluid"
+                    />
+                  </figure>
+                  <figcaption>
+                    <h5>Mental Health Landing Page</h5>
+                    <p>
+                      Supporting mental wellness by providing accessible
+                      resources and expert guidance. Offering tools to manage
+                      stress, anxiety, and emotional challenges with a safe,
+                      engaging design.
+                    </p>
+                  </figcaption>
+                </div>
+              </a>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="col-lg-4 col-md-6 project htmlCss javascript">
+              <a href="https://animesh-elearning.netlify.app/" target="_blank">
+                <div class="item">
+                  <figure>
+                    <img
+                      src="images/education.png"
+                      alt="e-learning"
+                      class="img-fluid"
+                    />
+                  </figure>
+                  <figcaption>
+                    <h5>E-Learning Landing Page</h5>
+                    <p>
+                      Interactive and user-friendly platform for online
+                      learning. Features responsive layouts, intuitive
+                      navigation, and a clean UI for effective education
+                      experiences.
+                    </p>
+                  </figcaption>
+                </div>
+              </a>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="col-lg-4 col-md-6 project htmlCss jquery">
+              <a href="https://animesh-furnishop.netlify.app/" target="_blank">
+                <div class="item">
+                  <figure>
+                    <img
+                      src="images/furniture.png"
+                      alt="furniture"
+                      class="img-fluid"
+                    />
+                  </figure>
+                  <figcaption>
+                    <h5>Furniture Landing Page</h5>
+                    <p>
+                      A modern, responsive landing page for a furniture brand.
+                      Built with HTML, CSS, and jQuery, it blends clean design,
+                      product focus, and engaging animations.
+                    </p>
+                  </figcaption>
+                </div>
+              </a>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="col-lg-4 col-md-6 project htmlCss javascript">
+              <a
+                href="https://animesh-celestia-noire.netlify.app/"
+                target="_blank"
+              >
+                <div class="item">
+                  <figure>
+                    <img
+                      src="images/clasteria-noire.png"
+                      alt="clasteria-noire"
+                      class="img-fluid"
+                    />
+                  </figure>
+                  <figcaption>
+                    <h5>Space Website Landing Page</h5>
+                    <p>
+                      A visually captivating landing page themed around space
+                      exploration with futuristic visuals, smooth transitions,
+                      and responsive design using HTML, CSS, and JS.
+                    </p>
+                  </figcaption>
+                </div>
+              </a>
+            </div>
+
+            <!-- Project 5 -->
+            <div
+              class="col-lg-4 col-md-6 project htmlCss boots_trap javascript"
+            >
+              <a href="https://mainproject5.netlify.app/" target="_blank">
+                <div class="item">
+                  <figure>
+                    <img
+                      src="images/factorypro.png"
+                      alt="FactoryPro"
+                      class="img-fluid"
+                    />
+                  </figure>
+                  <figcaption>
+                    <h5>FactoryPro Website</h5>
+                    <p>
+                      Full-scale manufacturing company website with multiple
+                      sections — built using HTML, Bootstrap, and JavaScript.
+                      Focused on functionality and smooth user flow.
+                    </p>
+                  </figcaption>
+                </div>
+              </a>
+            </div>
+
+            <!-- Project 6 -->
+            <div
+              class="col-lg-4 col-md-6 project htmlCss boots_trap javascript"
+            >
+              <a
+                href="https://animeshportfolio144.netlify.app/"
+                target="_blank"
+              >
+                <div class="item">
+                  <figure>
+                    <img
+                      src="images/image.png"
+                      alt="Portfolio"
+                      class="img-fluid"
+                    />
+                  </figure>
+                  <figcaption>
+                    <h5>Portfolio Website</h5>
+                    <p>
+                      Personal portfolio showcasing my development skills and
+                      projects with smooth animations and a modern responsive
+                      design built in HTML, CSS, and JavaScript.
+                    </p>
+                  </figcaption>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- portfolio-sec-five-->
     <section class="contact" id="hire">
-    <div class="container">
+      <div class="container">
+        <!-- Section Heading -->
         <div class="row justify-content-center">
-            <div class="col-lg-8">
-                <div class="service-heading-content text-center">
-                    <h2 class="univ-heading-two-bottom">Contact Me</h2>
-                    <p class="univ-sub-para">Let’s collaborate to turn your ideas into impactful digital solutions.</p>
-                </div>
+          <div class="col-lg-8">
+            <div
+              class="service-heading-content text-center"
+              data-aos="fade-up"
+              data-aos-duration="1000"
+            >
+              <h2 class="univ-heading-two-bottom">Contact Me</h2>
+              <p class="univ-sub-para">
+                Let’s collaborate to turn your ideas into impactful digital
+                solutions.
+              </p>
             </div>
+          </div>
         </div>
-        <div class="contact-form-wrapper">
-            <div class="row justify-content-center">
-                <div class="col-lg-6 col-md-10">
-                    <form id="contact-form">
-                        <input type="text" placeholder="Name" name="fullname" id="name" required>
-                        <input type="email" name="email" placeholder="Email" id="e_mail" required>
-                        <input type="tel" name="mobileno" placeholder="Phone Number" id="mobile_no" required>
-                        <textarea name="message" id="message" placeholder="Share your vision" required></textarea>
-                        <div class="input-btn-wrapper">
-                            <input type="submit" value="Send">
-                        </div>
-                        <p id="status" style="margin-top:10px; color:#2563eb;"></p>
-                    </form>
+
+        <!-- Contact Form -->
+        <div
+          class="contact-form-wrapper"
+          data-aos="zoom-in"
+          data-aos-delay="200"
+        >
+          <div class="row justify-content-center">
+            <div class="col-lg-6 col-md-10">
+              <form id="contact-form">
+                <input
+                  type="text"
+                  placeholder="Name"
+                  name="fullname"
+                  id="name"
+                  required
+                  data-aos="fade-up"
+                  data-aos-delay="300"
+                />
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="Email"
+                  id="e_mail"
+                  required
+                  data-aos="fade-up"
+                  data-aos-delay="400"
+                />
+                <input
+                  type="tel"
+                  name="mobileno"
+                  placeholder="Phone Number"
+                  id="mobile_no"
+                  required
+                  data-aos="fade-up"
+                  data-aos-delay="500"
+                />
+                <textarea
+                  name="message"
+                  id="message"
+                  placeholder="Share your vision"
+                  required
+                  data-aos="fade-up"
+                  data-aos-delay="600"
+                ></textarea>
+                <div
+                  class="input-btn-wrapper"
+                  data-aos="fade-up"
+                  data-aos-delay="700"
+                >
+                  <input type="submit" value="Send" />
                 </div>
+                <p id="status" style="margin-top: 10px; color: #2563eb"></p>
+              </form>
             </div>
+          </div>
         </div>
-    </div>
+      </div>
     </section>
 
     <!-- footer -->
     <footer>
-        <div class="container">
-            <div class="footer-content-main">
-                <div class="row justify-content-center">
-                    <div class="col-lg-7">
-                        <div class="footer-content">
-                            <div class="footer-logo">
-                                <a href="">
-                                    <p class="footer-text">Animesh</p>
-                                </a>
-                            </div>
-                            <div class="footer-menu">
-                                <ul>
-                                    <li><a href="#home">Home</a></li>
-                                    <li><a href="#service">Services</a></li>
-                                    <li><a href="#about">About me</a></li>
-                                    <li><a href="#projects">Projects</a></li>
-                                    <li><a href="#hire">Contact me</a></li>
-                                </ul>
-                            </div>
-
-                            <div class="social-icons">
-                                <ul class="social-icons d-flex">
-                                    <li><a href="https://www.linkedin.com/in/animesh-karan-664247368/" target="_blank"><i
-                                                class="fa-brands fa-linkedin-in"></i></a></li>
-                                    <li><a href="https://github.com/Optimas-CSE23L197" target="_blank"><i
-                                                class="fa-brands fa-github"></i></a>
-                                    </li>
-                                </ul>
-                            </div>
-                            <div class="contact-details">
-                                <p>
-                                    <a href="mailto:karananimesh144@gmail.com">
-                                        <i class="fa-solid fa-envelope"></i> karananimesh144@gmail.com
-                                    </a>
-                                </p>
-
-                                <p>
-                                    <a href="tel:+916294690079">
-                                        <i class="fa-solid fa-phone"></i> +91 6294690079
-                                    </a>
-                                </p>
-
-                            </div>
-                            <div class="copyright text-center">
-                                <p>Designed &#169; by Animesh Karan</p>
-                            </div>
-                        </div>
-                    </div>
+      <div class="container">
+        <div class="footer-content-main">
+          <div class="row justify-content-center">
+            <div class="col-lg-7">
+              <div class="footer-content">
+                <div class="footer-logo">
+                  <a href="">
+                    <p class="footer-text">Animesh</p>
+                  </a>
                 </div>
+                <div class="footer-menu">
+                  <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#service">Services</a></li>
+                    <li><a href="#about">About me</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#hire">Contact me</a></li>
+                  </ul>
+                </div>
+
+                <div class="social-icons">
+                  <ul class="social-icons d-flex">
+                    <li>
+                      <a
+                        href="https://www.linkedin.com/in/animesh-karan-664247368/"
+                        target="_blank"
+                        ><i class="fa-brands fa-linkedin-in"></i
+                      ></a>
+                    </li>
+                    <li>
+                      <a
+                        href="https://github.com/Optimas-CSE23L197"
+                        target="_blank"
+                        ><i class="fa-brands fa-github"></i
+                      ></a>
+                    </li>
+                  </ul>
+                </div>
+                <div class="contact-details">
+                  <p>
+                    <a href="mailto:karananimesh144@gmail.com">
+                      <i class="fa-solid fa-envelope"></i>
+                      karananimesh144@gmail.com
+                    </a>
+                  </p>
+
+                  <p>
+                    <a href="tel:+916294690079">
+                      <i class="fa-solid fa-phone"></i> +91 6294690079
+                    </a>
+                  </p>
+                </div>
+                <div class="copyright text-center">
+                  <p>Designed &#169; by Animesh Karan</p>
+                </div>
+              </div>
             </div>
+          </div>
         </div>
+      </div>
     </footer>
 
-    <script type="text/javascript"
-        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
-    </script>
-    <script src=" https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
-    </script>
+    <div class="uppper-up-btn">
+      <a href="#" id="scrollBtn"><i class="fa-solid fa-arrow-up"></i></a>
+    </div>
+
+    <script
+      type="text/javascript"
+      src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+    ></script>
+    <script
+      src=" https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
 
     <!-- EmailJS SDK -->
     <script>
-        (function(){
-                emailjs.init({
-                publicKey: "En8UE2sNlV6rOFVY5",
-            });
-        })();
-
-        // Form submission handler
-        const form = document.getElementById('contact-form');
-        const status = document.getElementById('status');
-
-        form.addEventListener('submit', function(event) {
-            event.preventDefault();
-
-            // Simple validation
-            const name = document.getElementById('name').value.trim();
-            const email = document.getElementById('e_mail').value.trim();
-            const phone = document.getElementById('mobile_no').value.trim();
-            const message = document.getElementById('message').value.trim();
-
-            if(!name || !email || !phone || !message){
-                status.style.color = 'red';
-                status.textContent = 'Please fill out all fields.';
-                return;
-            }
-
-            status.style.color = '#2563eb';
-            status.textContent = 'Sending...';
-
-            emailjs.send('service_fdrt58g', 'template_rl01g2f', {
-                name: name,
-                email: email,
-                phone: phone,
-                message: message,
-                time: new Date().toLocaleString()
-            })
-            .then(function(response) {
-                console.log('SUCCESS!', response.status, response.text);
-                status.style.color = 'green';
-                status.textContent = 'Message sent successfully!';
-                form.reset();
-            }, function(error) {
-                console.log('FAILED...', error);
-                status.style.color = 'red';
-                status.textContent = 'Failed to send message. Please try again.';
-            });
+      (function () {
+        emailjs.init({
+          publicKey: "En8UE2sNlV6rOFVY5",
         });
+      })();
+
+      // Form submission handler
+      const form = document.getElementById("contact-form");
+      const status = document.getElementById("status");
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        // Simple validation
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("e_mail").value.trim();
+        const phone = document.getElementById("mobile_no").value.trim();
+        const message = document.getElementById("message").value.trim();
+
+        if (!name || !email || !phone || !message) {
+          status.style.color = "red";
+          status.textContent = "Please fill out all fields.";
+          return;
+        }
+
+        status.style.color = "#2563eb";
+        status.textContent = "Sending...";
+
+        emailjs
+          .send("service_fdrt58g", "template_rl01g2f", {
+            name: name,
+            email: email,
+            phone: phone,
+            message: message,
+            time: new Date().toLocaleString(),
+          })
+          .then(
+            function (response) {
+              console.log("SUCCESS!", response.status, response.text);
+              status.style.color = "green";
+              status.textContent = "Message sent successfully!";
+              form.reset();
+            },
+            function (error) {
+              console.log("FAILED...", error);
+              status.style.color = "red";
+              status.textContent = "Failed to send message. Please try again.";
+            }
+          );
+      });
     </script>
 
-
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        once: true, // Animation happens only once
+        mirror: true, // Animate elements when scrolling past them
+      });
+    </script>
     <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
     <script>
-        var typed = new Typed('#element', {
-            strings: ['Ui Designer', 'Frontend Developer', 'Backend Developer'],
-            typeSpeed: 100,
-            backSpeed: 100,
-            loop: true,
-        });
+      var typed = new Typed("#element", {
+        strings: ["Ui Designer", "Frontend Developer", "Backend Developer"],
+        typeSpeed: 150,
+        backSpeed: 150,
+        loop: true,
+      });
     </script>
     <!-- external/custom js -->
-    <script src="js/script.js">
-    </script>
-</body>
-
+    <script src="js/script.js"></script>
+  </body>
 </html>
