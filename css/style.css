@@ -19,9 +19,10 @@ body {
   background-color: #1e1e1e;
 }
 
-html,body {
-    overflow-x: hidden;
-    width: 100%;
+html,
+body {
+  overflow-x: hidden;
+  width: 100%;
 }
 
 /* custom scrollbar */
@@ -98,6 +99,7 @@ p {
   position: absolute;
   width: 100%;
   top: 41px;
+  z-index: 9999;
 }
 
 .navbar .nav-wrapper {

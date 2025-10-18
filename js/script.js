@@ -25,6 +25,34 @@ document.querySelectorAll(".menu-part a").forEach((link) => {
   });
 });
 
+let navlinks = document.querySelectorAll(".menu-part ul li a");
+let menuPart = document.querySelector(".nav-wrapper .menu-part");
+let toggleIcon = document.querySelector(".toggler i");
+
+// Loop through all nav links
+for (let i = 0; i < navlinks.length; i++) {
+  navlinks[i].addEventListener("click", function () {
+    // Remove old active link
+    for (let j = 0; j < navlinks.length; j++) {
+      navlinks[j].classList.remove("active");
+    }
+
+    // Add active class to current link
+    this.classList.add("active");
+
+    // Hide menu after click (remove .d-block class)
+    if (menuPart) {
+      menuPart.classList.remove("d-menu");
+    }
+
+    // Reset toggler icon back to bars
+    if (toggleIcon) {
+      toggleIcon.classList.remove("fa-xmark");
+      toggleIcon.classList.add("fa-bars");
+    }
+  });
+}
+
 // dynamic skill offset
 window.onload = function () {
   let meter = document.querySelectorAll(".meter");
